@@ -3,6 +3,7 @@ Sobre o Projeto
 Sistema de gestão de estoque desenvolvido em C# para controle de produtos, alertas de vencimento e movimentações em tempo real.
 
 Funcionalidades
+
 ✅ Cadastro de produtos com validade e estoque mínimo
 
 ✅ Controle de entradas e saídas
@@ -59,3 +60,4 @@ Mercearias e mercados
 Pequenas e médias empresas
 
 Qualquer negócio que precise controlar estoque
+
